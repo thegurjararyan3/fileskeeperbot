@@ -2,7 +2,7 @@
 Telegram Book Bot - The Course Guy
 Run this on your laptop, bot stays alive until you close terminal
 """
-
+import os
 import logging
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
